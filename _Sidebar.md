@@ -12,5 +12,9 @@
 + [gant-chart](https://docs.google.com/spreadsheets/d/1m0tguC0vIZ8sBn886PNppD1kELUVEW_CvqtS7hFO5sA/edit?usp=drive_web&ouid=103377748822415312882)
 
 
+**Tool box**
++ [EiT Toolbox](https://sites.google.com/view/eit-toolbox)
++ [Eit handbook](https://e-learn.sdu.dk/bbcswebdav/pid-6053076-dt-content-rid-11453434_2/courses/T700012101-1-E20/eit20-handbook-20201009.pdf)
+
 
 
