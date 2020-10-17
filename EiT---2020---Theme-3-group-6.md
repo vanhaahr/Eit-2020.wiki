@@ -1,4 +1,5 @@
-##Group Members:
+##Group Members:<br/>
+
 Thea Olsen 
 Nicoline Madsen
 Mathias Levinsen
