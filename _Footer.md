@@ -1,0 +1,1 @@
+![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.kontekstkommunikation.dk%2Fsdg&psig=AOvVaw3MN7IzlKv5O6DO9Z13HcRZ&ust=1603365961568000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCOCfqefJxewCFQAAAAAdAAAAABAD)
