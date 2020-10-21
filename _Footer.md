@@ -1,1 +1,1 @@
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.kontekstkommunikation.dk%2Fsdg&psig=AOvVaw3MN7IzlKv5O6DO9Z13HcRZ&ust=1603365961568000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCOCfqefJxewCFQAAAAAdAAAAABAD)
+![](https://images.squarespace-cdn.com/content/v1/599bf00ed55b4135ade4e8d9/1586797906612-NX41E019PP9K6DCE17F9/ke17ZwdGBToddI8pDm48kGd02M0rFpYEUlBgCZRpLLsUqsxRUqqbr1mOJYKfIPR7LoDQ9mXPOjoJoqy81S2I8N_N4V1vUb5AoIIIbLZhVYxCRW4BPu10St3TBAUQYVKcfMwBKARd9SWXY-MTMyvegqW1GS3g6CYTGScmZXuZncsvG0BhDFEeoqaRz98lkj-Q/E_SDG_logo_without_UN_emblem_square_RGB-1024x606.png?format=1000w)
